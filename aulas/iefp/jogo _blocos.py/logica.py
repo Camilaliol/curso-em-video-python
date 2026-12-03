@@ -105,7 +105,7 @@ class EstadoDoJogo:
     #COLISÃO DA BOLA COM A BARRA            
         #SÓ REBATE SE A BOLA ESTIVER A DESCER
         if self.bola.colliderect(self.barra) and self.bola_vel_y > 0:
-            self.bola_vel_y *= -1
+            self.bola_vel_y = - self.velocidade_base
             self.combo = 0
             if self.bola_vel_x > 0:
                 self.bola_vel_x = self.velocidade_base
